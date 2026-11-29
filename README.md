@@ -5,6 +5,7 @@ Este proyecto consiste en la extracción, limpieza, transformación (ETL) y mode
 
 ## Vista previa del modelo y reporte
 ![Vista previa del entregable](Dependencia de consultas.png)
+
 ![Vista de modelo](Vista de modelo.png)
 
 ## Especificaciones técnicas del entregable
