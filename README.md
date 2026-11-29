@@ -17,10 +17,10 @@ Este proyecto consiste en la extracción, limpieza, transformación (ETL) y mode
   * Normalización de tipos de datos (fechas, textos, valores numéricos y moneda).
   * Estandarización y creación de columnas calculadas necesarias para el análisis.
 * **Modelado de datos (Power Pivot):**
-  * Estructura relacional compuesta por **[X] tablas** (tabla de hechos y tablas de dimensiones).
+  * Estructura relacional compuesta por tabla de hechos y tablas de dimensiones.
   * Configuración de relaciones uno a muchos (`1:*`) y cardinalidad adecuada para evitar ambigüedades.
 * **Tabla Calendario (Lenguaje M):**
-  * Creación dinámica de tabla de fechas mediante script en **Lenguaje M** (`List.Dates`), incluyendo columnas de año, mes, número de mes, trimestre y día de la semana.
+  * Creación dinámica de tabla de fechas mediante script en Lenguaje M, incluyendo columnas de año, mes, número de mes, trimestre y día de la semana.
 
 ## Herramientas utilizadas
 * **Power BI Desktop**
