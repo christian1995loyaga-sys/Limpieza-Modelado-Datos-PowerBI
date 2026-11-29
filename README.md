@@ -8,6 +8,7 @@ Este proyecto consiste en la extracción, limpieza, transformación (ETL) y mode
 ![Vista de modelo](Vista de modelo.png)
 
 ## Especificaciones técnicas del entregable
+
 * **Archivo entregable:** `[Limpieza-Modelado-Datos-PowerBI].pbix`
 * **Fuente de datos:** `[https://databrighten.com/datasets/sales-orders/?utm_source=chatgpt.com]`
 * **Limpieza y transformación (Power Query):**
