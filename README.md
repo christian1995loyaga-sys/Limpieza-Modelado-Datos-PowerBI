@@ -4,9 +4,9 @@
 Este proyecto consiste en la extracción, limpieza, transformación (ETL) y modelado relacional de un conjunto de datos superior a **5,000 registros** utilizando **Power BI Desktop**. El objetivo principal es preparar datos crudos mediante **Power Query** y estructurar un modelo analítico sólido de al menos **4 tablas** en **Power Pivot** para garantizar la integridad de la información y facilitar el análisis posterior.
 
 ## Vista previa del modelo y reporte
-![Vista previa del entregable](Dependencia de consultas.png)
+![Vista previa del entregable](Dependencia_de_consultas.png)
 
-![Vista de modelo](Vista de modelo.png)
+![Vista de modelo](Vista_de_modelo.png)
 
 ## Especificaciones técnicas del entregable
 
